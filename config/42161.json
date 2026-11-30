@@ -1,0 +1,42 @@
+{
+  "chain_id": 42161,
+  "factories": {
+    "UniswapV2Factory": "0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9",
+    "UniswapV3Factory": "0x1F98431c8aD98523631AE4a59f267346ea31F984",
+    "PoolManager": "0x360e68faccca8ca495c1b759fd9eee466db9fb32"
+  },
+  "common_tokens": [
+    "ETH",
+    "WETH",
+    "USDC",
+    "USD₮0",
+    "WBTC",
+    "ARB",
+    "USDG",
+    "DAI"
+  ],
+  "fallback_orders": [
+    [
+      "ETH",
+      "WETH",
+      "WBTC",
+      "USD₮0",
+      "USDC"
+    ],
+    [
+      "ETH",
+      "WETH",
+      "WBTC",
+      "USDC",
+      "USD₮0"
+    ]
+  ],
+  "blocked_pool_ids": [],
+  "hooks": [],
+  "aggregator_hook_sources": [],
+  "adhoc_hooks": [],
+  "adhoc_hook_quotes_enabled": false,
+  "unknown_hook_admission_enabled": true,
+  "aggregator_hook_discovery_sec": 60,
+  "aggregator_hook_bounds_refresh_sec": 3600
+}
