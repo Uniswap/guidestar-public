@@ -45,7 +45,19 @@
     "0x1c59b502e27ba45ff31f452315dda3e2b2aec020b5042f9d39000b99cdf87669",
     "0x33af3ece07aa0b43e97f90bab4fa7e6102e411f1ebd252bd0e845427e9e6edbd"
   ],
-  "hooks": [],
+  "hooks": [
+    {
+      "poolKey": {
+        "primaryToken": "0x020ea771fd46A30b9DEf546463f8B4cDd199352e",
+        "secondaryToken": "USDC",
+        "fee": 0,
+        "tickSpacing": 1,
+        "hooks": "0xD49F2426c19cba72d7Ae919D7704f3497b234888"
+      },
+      "poolId": "0x1eba073a6a00bc20e051d73c534afd965fd5a3b8e6c6fb7aba993293c617a16e",
+      "customQuote": true
+    }
+  ],
   "aggregator_hook_sources": [
     {
       "protocol": "pancakeSwapV3",
