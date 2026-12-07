@@ -333,6 +333,10 @@
     {
       "address": "0xf13bdafb90c79f2201e2ce42010c8ef75fede8c4",
       "bypassDepthGate": false
+    },
+    {
+      "address": "0x8fb66c6e0f3cbb25001e0f1c0352cc888cff6444",
+      "bypassDepthGate": false
     }
   ],
   "adhoc_hook_quotes_enabled": true,
