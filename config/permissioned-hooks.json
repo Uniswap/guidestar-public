@@ -13,6 +13,11 @@
           {
             "address": "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
             "decimals": 18
+          },
+          {
+            "address": "0xea09efaebf6b5167e3a7b1d40886eafcab76fa6b",
+            "decimals": 2,
+            "underlyingToken": "0x1cc8e2c5e93ca2439a8e4fc6c9cd68381267d76f"
           }
         ]
       }
@@ -67,6 +72,11 @@
       {
         "hookAddress": "0x51247e2291d290d17c08813a175ac86465ede8c0",
         "adapters": [
+          {
+            "address": "0x2c412012341727f23c940ca01c27dccf6e702ae8",
+            "decimals": 2,
+            "underlyingToken": "0x684f9809304c0eabf9910369eb4bce06e6ad9cc1"
+          },
           {
             "address": "0x8308119359f9fb7dea90b1b977276a6d89902818",
             "decimals": 18,
