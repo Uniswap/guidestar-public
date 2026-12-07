@@ -19,6 +19,7 @@
   ],
   "blocked_pool_ids": [],
   "hooks": [],
+  "hook_addresses": [],
   "aggregator_hook_sources": [],
   "adhoc_hooks": [
     {

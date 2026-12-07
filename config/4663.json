@@ -477,6 +477,7 @@
       "customQuote": true
     }
   ],
+  "hook_addresses": [],
   "aggregator_hook_sources": [
     {
       "protocol": "aerodromeSlipstream",
