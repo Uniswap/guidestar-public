@@ -940,6 +940,38 @@
     {
       "address": "0xd061f665d1c4816787fceaa168fa66c59d3abcc0",
       "bypassDepthGate": false
+    },
+    {
+      "address": "0xb496109611aafb4f4b3792fff19f7bc80e5d65cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x4d51f3c2be02329c3270ce32ce1b38bd7fc620cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0xeb1e05df4b1e0e7eed94cd06628900868ea3a0cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0xbbcbd97241525086889f0b30bcf383831221e8cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x56b6f9d5afe2335dcbb974777357088e38e620cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x0af57f62982d03066ef917acad87f771c06528ec",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x778b0c4eea7d35d66513b587ba87fc9084b0eacc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x48b8f6ad3a1b4aa477314c9a23035b8f84dde8cc",
+      "bypassDepthGate": false
     }
   ],
   "adhoc_hook_quotes_enabled": true,

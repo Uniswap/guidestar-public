@@ -349,6 +349,26 @@
     {
       "address": "0xff74be9d3596ea7a33bb4983dd7906fb34135040",
       "bypassDepthGate": false
+    },
+    {
+      "address": "0x8dc3b85e1dc1c846ebf3971179a751896842e5dc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0xc90eddf51569270e06270ea98f7efff828dde0cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x9e39e2aea10df684c9bef7a6ce52c02a26bf98cc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0x1f91c998e7c2f4b690d75bdbf6502bdcd6e02acc",
+      "bypassDepthGate": false
+    },
+    {
+      "address": "0xbd53d10cc87127a6dcc38cbf285688e8dacf6acc",
+      "bypassDepthGate": false
     }
   ],
   "adhoc_hook_quotes_enabled": true,
