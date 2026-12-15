@@ -34,7 +34,18 @@
   "blocked_pool_ids": [],
   "hooks": [],
   "hook_addresses": [],
-  "aggregator_hook_sources": [],
+  "aggregator_hook_sources": [
+    {
+      "protocol": "wooFi",
+      "hook": "0x772d41Ff3325b5457be90cD79f0dD5C56Be12888",
+      "implementationPins": [
+        {
+          "proxy": "0x5520385bFcf07Ec87C4c53A7d8d65595Dff69FA4",
+          "implementation": "0x7b5fDb8C89A616d319202704B0eA18b168654281"
+        }
+      ]
+    }
+  ],
   "adhoc_hooks": [],
   "adhoc_hook_quotes_enabled": false,
   "unknown_hook_admission_enabled": true,
