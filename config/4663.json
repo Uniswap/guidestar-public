@@ -972,6 +972,10 @@
     {
       "address": "0x48b8f6ad3a1b4aa477314c9a23035b8f84dde8cc",
       "bypassDepthGate": false
+    },
+    {
+      "address": "0x89f06408db183b130b3124d8a8c40a248c6075ef",
+      "bypassDepthGate": false
     }
   ],
   "adhoc_hook_quotes_enabled": true,
