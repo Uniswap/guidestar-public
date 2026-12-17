@@ -174,32 +174,36 @@
   "aggregator_hook_sources": [
     {
       "protocol": "curveStableSwap",
-      "factory": "0x6D2dfa3F75d2a84A4Ad135E501423ecC5D435262",
+      "factory": "0xfF2cC2ADb37016e9482466b926039CbD023Fc1d3",
       "maxRecords": 1
     },
     {
       "protocol": "curveStableSwapNG",
-      "factory": "0x84E25F5Fa505A364ad7429068013D1Ca2B0d1628"
+      "factory": "0x8Ca47E445c8e79d1CBF2fEb18A44Bd6fdE10Ad4f"
     },
     {
       "protocol": "fluidDexT1",
-      "factory": "0x93E11C2b6Bf3fdbaE87727eB7cF1314e033Cba41"
+      "factory": "0xB82b3A65b0f36dBB26032B680dd6306255195078"
     },
     {
       "protocol": "sushiSwapV2",
-      "hook": "0x0246A4307C13BfE516139f55EaaEDd3483882888"
+      "hook": "0x0221C1B3248cE3B3c877b09160c4d945e7f82888"
     },
     {
       "protocol": "sushiSwapV3",
-      "hook": "0x0359E30D4E8E098f1033f948182F88E43EfD6888"
+      "hook": "0x038AFCbD96eDf0E80B28443906d7F9546eD42888"
     },
     {
       "protocol": "pancakeSwapV3",
-      "hook": "0x9338644744b78A28db36cbf535C7d4E4eb17A888"
+      "hook": "0x931157A937a6dD60AC1DC9C9E44a5e0802452888"
     },
     {
       "protocol": "pancakeSwapV2",
-      "hook": "0x0207Bcb5fc4b740167c578e59BDe59801e78E888"
+      "hook": "0x023625BC2f5bcD2B99903Fa63A6C4D154C872888"
+    },
+    {
+      "protocol": "aeroSlipstreamV3",
+      "hook": "0xA132f14b14F66bD59420E07353912858DA1A2888"
     }
   ],
   "adhoc_hooks": [

@@ -62,23 +62,31 @@
   "aggregator_hook_sources": [
     {
       "protocol": "pancakeSwapV3",
-      "hook": "0x9388fcCc70A90e268dbe8a4FbC5E7024EbF86888"
+      "hook": "0x93a77D84B915F4Ddc277584E3F65d4255A072888"
     },
     {
       "protocol": "aerodromeSlipstream",
-      "hook": "0xa1d866042c0989570Cc35ce102C03d14184EE888"
+      "hook": "0xa160D8443180173605aD8f0aaCbFD235C54d2888"
     },
     {
       "protocol": "aerodromeSlipstream",
-      "hook": "0xA1dfe862f1111F5e9D466FD4D7297d7D4fA76888"
+      "hook": "0xA1a5248Da88ca5668487f7583f53FFf0fc052888"
     },
     {
       "protocol": "aerodromeSlipstream",
-      "hook": "0xA1C07422Cf2074b493ec756e38C52525aba82888"
+      "hook": "0xa12A1493876aE0A617f1e672f94F7885eE862888"
     },
     {
       "protocol": "aeroSlipstreamV3",
-      "hook": "0xa17Be220BFb2325482b32E5C6e3d7cF2b7702888"
+      "hook": "0xA136a61364d2B2F728799366ecabd95EC82A2888"
+    },
+    {
+      "protocol": "velodromeV2",
+      "hook": "0xa2967710f6BD5c39a82beea75556a57160e82888"
+    },
+    {
+      "protocol": "velodromeV2",
+      "hook": "0xa34ff3138Aae3a1b8A49F204B46bADE772e02888"
     }
   ],
   "adhoc_hooks": [

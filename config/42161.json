@@ -37,7 +37,7 @@
   "aggregator_hook_sources": [
     {
       "protocol": "wooFi",
-      "hook": "0x772d41Ff3325b5457be90cD79f0dD5C56Be12888",
+      "hook": "0x7776B8872702a2Bb03f8DDF169F4c68Ad6fF2888",
       "implementationPins": [
         {
           "proxy": "0x5520385bFcf07Ec87C4c53A7d8d65595Dff69FA4",

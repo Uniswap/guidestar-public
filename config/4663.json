@@ -481,11 +481,15 @@
   "aggregator_hook_sources": [
     {
       "protocol": "aerodromeSlipstream",
-      "hook": "0xA117C4f25474b1283345E4DF8D88b9aeC4F62888"
+      "hook": "0xa16aAfbdF4067D291DB3075A81ee04D861882888"
     },
     {
       "protocol": "aerodromeSlipstream",
-      "hook": "0xA1AD09c98710d2C709e3bea03708823255312888"
+      "hook": "0xA1666f59B0A6D8176266d00978CBe3A710482888"
+    },
+    {
+      "protocol": "aeroSlipstreamV3",
+      "hook": "0xA10E773Cf68AAAe6f77994E8ef5C987C04212888"
     }
   ],
   "adhoc_hooks": [
